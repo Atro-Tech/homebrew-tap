@@ -12,4 +12,4 @@ Atro checks the security settings on your Mac and fixes what is wrong.
 - Atro updates itself after that.
 - To remove Atro: `brew uninstall --cask atro`
 
-The cask file in `Casks/` is written by Atro's release process with every Mac release.
+The cask file in `Casks/` is written by Atro's release process with every Mac release. The first cask arrives with Atro 1.1.
