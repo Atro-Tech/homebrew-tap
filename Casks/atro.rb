@@ -1,6 +1,6 @@
 cask "atro" do
-  version "1.2.17"
-  sha256 "f041669408b2c59b12804ac53eef5a6ec357ff34c9c04411c594469e9fd1abdc"
+  version "1.2.18"
+  sha256 "72dfbd59dc52d76af9544807f5bd9ca8d9b9517c5f8937b0e87e1aa7247db923"
 
   url "https://updates.atro.com/download/#{version}/Atro-Device-Security-#{version}.pkg"
   name "Atro Device Security"
